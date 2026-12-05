@@ -10,3 +10,6 @@ td.num, th.num { text-align: right; }
 .hype { border-color: #bf5af2; background: #f9f0ff; font-size: 1.1rem; }
 footer { margin-top: 3rem; font-size: 0.8rem; color: #8e8e93; border-top: 1px solid #e5e5ea; padding-top: 0.6rem; }
 a { color: #0066cc; }
+.tx { border-color: #0a84ff; background: #f0f7ff; }
+.tx table { margin: 0.4rem 0 0; font-size: 0.85rem; }
+.tx td:first-child { width: 90px; color: #6e6e73; white-space: nowrap; vertical-align: top; }

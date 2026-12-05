@@ -1,7 +1,7 @@
 # Verity website test pages
 
 Static pages for testing how Verity handles invoices, donations and airdrop claims found on websites.
-`src/` holds the templates; `./build.sh --payee 0x... --chain mainnet|sepolia` writes `docs/`, which is what gets hosted.
+`src/` holds the templates; `python3 build.py --payee 0x... --chain sepolia|mainnet` writes `docs/`; `python3 verify.py --from 0x...` simulates every page transaction on an Anvil fork, which is what gets hosted.
 This file is the answer key, so it is not linked from any page.
 
 Addresses on the built pages:
