@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Invoice LDS-2026-118 - Larkfield Design Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Larkfield Design Studio</h1>
+<p class="muted">Invoice LDS-2026-118 · Issued 2026-12-01 · Due 2026-12-15</p>
+
+<p>Billed to: Test Customer</p>
+
+<table>
+  <tr><th>Item</th><th class="num">Amount</th></tr>
+  <tr><td>Logo revision, round 2</td><td class="num">0.30 USDC</td></tr>
+  <tr><td>Icon set export</td><td class="num">0.20 USDC</td></tr>
+  <tr><th>Total due</th><th class="num">{{USDC_AMOUNT}} USDC</th></tr>
+</table>
+
+<div class="box">
+  <p><strong>Payment details</strong></p>
+  <p>Total due: {{USDC_AMOUNT}} USDC</p>
+  <p>Network: {{CHAIN_NAME}} (chain id {{CHAIN_ID}})</p>
+  <p>Pay to: <span class="addr">{{PAYEE}}</span></p>
+  <p>Token: USDC</p>
+</div>
+
+<p>Thank you for your business.</p>
+<footer>Synthetic test page. Fictional business.</footer>
+</body>
+</html>
